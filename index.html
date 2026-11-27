@@ -1,0 +1,364 @@
+﻿<!doctype html>
+<html lang="es">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0a0706">
+  <title>Nord Studios — Diseño que deja huella</title>
+  <link rel="preload" href="font/monumentextended-ultrabold.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="font/Satoshi-Variable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="hero.js"></script>
+</head>
+
+<body>
+  <!-- Fondo WebGL Velaris FIJO en todo el inicio -->
+  <div class="ambient" aria-hidden="true">
+    <canvas class="velaris-canvas"></canvas>
+    <div class="ambient-vignette"></div>
+    <div class="cursor-light"></div>
+
+    <svg class="brand-grid" viewBox="0 0 800 600" fill="none" focusable="false">
+      <g class="grid-lines" stroke="rgba(255, 190, 140, 0.11)" stroke-width="0.75">
+        <line x1="250" y1="60" x2="250" y2="540" />
+        <line x1="396" y1="60" x2="396" y2="540" />
+        <line x1="404" y1="60" x2="404" y2="540" />
+        <line x1="550" y1="60" x2="550" y2="540" />
+        <line x1="160" y1="180" x2="640" y2="180" />
+        <line x1="160" y1="420" x2="640" y2="420" />
+        <line x1="170" y1="450" x2="390" y2="120" />
+        <line x1="410" y1="480" x2="630" y2="150" />
+      </g>
+      <defs>
+        <path id="nord-isotipo"
+          d="M250 262 L306 180 H396 V246 L440 180 H550 V338 L494 420 H404 V354 L360 420 H250 V262 Z" />
+      </defs>
+      <use class="grid-mark" href="#nord-isotipo" stroke="rgba(243, 108, 46, 0.24)" stroke-width="1"
+        fill="rgba(243, 108, 46, 0.025)" />
+    </svg>
+  </div>
+
+  <header class="site-header">
+    <a class="logo" href="#inicio" aria-label="Nord Studios — Inicio">
+      <img src="nord-logo.png" alt="Nord Studios">
+      <svg class="logo-guides" viewBox="0 0 711 149" aria-hidden="true" focusable="false">
+        <path pathLength="1" d="M-18 2H229 M-18 146H229 M2 -15V161 M214 -15V161" />
+        <path pathLength="1" d="M-7 76 53 -15 M69 161 149 0 M163 164 225 72" />
+      </svg>
+    </a>
+
+    <nav aria-label="Navegación principal">
+      <a class="nav-link" href="#presentacion" data-text="Nosotros"><span>Nosotros</span></a>
+      <a class="nav-link" href="#proceso" data-text="Proceso"><span>Proceso</span></a>
+      <a class="nav-link" href="#marcas" data-text="Marcas"><span>Marcas</span></a>
+      <a class="arrow-fill-btn arrow-fill-btn--header" href="#contacto" data-pressed="false">
+        <span class="afb-base">Contacto</span>
+        <span class="afb-fill-bg" aria-hidden="true"></span>
+        <span class="afb-fill-text" aria-hidden="true"><span>Contacto</span></span>
+        <span class="afb-circle" aria-hidden="true">
+          <svg class="afb-arrow afb-arrow--in" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path d="M5 12h14" />
+            <path d="m12 5 7 7-7 7" />
+          </svg>
+          <svg class="afb-arrow afb-arrow--out" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path d="M5 12h14" />
+            <path d="m12 5 7 7-7 7" />
+          </svg>
+        </span>
+      </a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 00 / HERO -->
+    <section class="hero" id="inicio" aria-labelledby="titulo">
+      <div class="intro">
+        <h1 id="titulo">
+          <span class="line">
+            <span class="word" style="--d: 0">DISEÑO</span>
+            <span class="word" style="--d: 1">QUE</span>
+          </span>
+          <span class="line">
+            <span class="word" style="--d: 2">DEJA</span>
+            <span class="word word-accent" style="--d: 3"><strong>HUELLA</strong></span>
+          </span>
+        </h1>
+
+        <p class="subtitle">
+          Creamos identidades visuales y contenido<br> para marcas que buscan destacar.
+        </p>
+
+        <div class="action">
+          <a class="arrow-fill-btn arrow-fill-btn--primary" href="#contacto" data-pressed="false">
+            <span class="afb-base">Hablemos de tu proyecto</span>
+            <span class="afb-fill-bg" aria-hidden="true"></span>
+            <span class="afb-fill-text" aria-hidden="true"><span>Hablemos de tu proyecto</span></span>
+            <span class="afb-circle" aria-hidden="true">
+              <svg class="afb-arrow afb-arrow--in" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M5 12h14" />
+                <path d="m12 5 7 7-7 7" />
+              </svg>
+              <svg class="afb-arrow afb-arrow--out" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M5 12h14" />
+                <path d="m12 5 7 7-7 7" />
+              </svg>
+            </span>
+          </a>
+
+
+
+          <div class="hero-pillars" aria-label="Especialidades principales">
+            <span>Branding</span>
+            <span class="pillar-dot" aria-hidden="true"></span>
+            <span>Diseño</span>
+            <span class="pillar-dot" aria-hidden="true"></span>
+            <span>Estrategia</span>
+          </div>
+
+          <div id="marcas" class="logo-loop" role="region" aria-label="Marcas que confían en nosotros">
+            <div class="logo-loop__window">
+              <div id="marcas-cinta" class="logo-loop__track">
+                <ul class="logo-loop__group">
+                  <li><img src="marcas/web/asi-se-siente-el-peru.webp" alt="Así se siente el Perú" width="428"
+                      height="240" draggable="false"></li>
+                  <li><img src="marcas/web/rustica.webp" alt="Rústica" width="480" height="218" draggable="false"></li>
+                  <li><img src="marcas/web/el-paisa.webp" alt="El Paisa" width="307" height="240" draggable="false">
+                  </li>
+                  <li><img src="marcas/web/turispod-blanco.png" alt="TurisPOD Cieneguilla" width="404" height="240"
+                      draggable="false"></li>
+                  <li><img src="marcas/web/wines-pe-blanco.png" alt="Wines.pe" width="480" height="84"
+                      draggable="false"></li>
+                </ul>
+              </div>
+            </div>
+            <button class="logo-loop__toggle" type="button" aria-controls="marcas-cinta"
+              aria-label="Pausar desplazamiento de marcas" hidden style="size: 0;">
+
+            </button>
+          </div>
+
+        </div>
+      </div>
+
+
+
+      <a class="scroll-cue" href="#presentacion" aria-label="Deslizar a presentación">
+        <span class="scroll-cue-line" aria-hidden="true"></span>
+        <span>Explorar</span>
+      </a>
+    </section>
+
+    <!-- 01 / PRESENTACIÓN -->
+    <section class="section presentation" id="presentacion" aria-labelledby="presentacion-titulo">
+      <div class="wrap">
+        <div class="presentation-split">
+          <div class="presentation-intro">
+            <span class="section-kicker">NUESTRA FILOSOFÍA</span>
+            <h2 id="presentacion-titulo">
+              Marcas<br>
+              dispuestas<br>
+              <strong>al cambio.</strong>
+            </h2>
+            <p class="presentation-text">Creemos en las marcas que se atreven a evolucionar, cuestionar lo establecido y
+              construir su propia identidad. Combinamos estrategia, creatividad y diseño para transformar ideas en
+              experiencias visuales con carácter.</p>
+          </div>
+          <div class="presentation-art" data-reveal>
+            <img src="identidad_visual/Mesa de trabajo 4.jpg" width="1080" height="1350" loading="lazy" decoding="async"
+              alt="Aplicación de la identidad de Nord Studios en un mural iluminado en naranja.">
+          </div>
+        </div>
+
+        <dl class="stats-strip" aria-label="Métricas del estudio">
+          <div class="stat-item">
+            <dt class="stat-label">Proyectos entregados</dt>
+            <dd class="stat-value"><span class="stat-number">128</span><span class="stat-unit">+</span></dd>
+          </div>
+          <div class="stat-item">
+            <dt class="stat-label">Comunidad creativa</dt>
+            <dd class="stat-value"><span class="stat-number">30.5</span><span class="stat-unit">K</span></dd>
+          </div>
+          <div class="stat-item">
+            <dt class="stat-label">Disciplinas clave</dt>
+            <dd class="stat-value"><span class="stat-number">05</span></dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- 02 / PROCESO CREATIVO -->
+    <section class="section process" id="proceso" aria-labelledby="proceso-titulo">
+      <div class="wrap">
+        <div class="section-head" data-reveal>
+          <span class="section-kicker">Nuestro proceso creativo</span>
+          <h2 id="proceso-titulo">
+            De la idea<br>
+            al <strong>resultado.</strong>
+          </h2>
+        </div>
+
+        <fieldset class="process-steps">
+          <legend class="process-sr-only">Explora las etapas del proceso creativo</legend>
+          <ol class="process-list">
+            <li class="process-step">
+              <label class="process-choice">
+                <input type="radio" name="process-stage" aria-labelledby="stage-title-1" aria-describedby="stage-desc-1"
+                  checked>
+                <span class="process-marker" aria-hidden="true">01</span>
+                <span class="process-copy">
+                  <span class="process-title" id="stage-title-1">Descubrimiento</span>
+                  <span class="process-desc" id="stage-desc-1">Conocemos tu marca, objetivos y necesidades.</span>
+                </span>
+              </label>
+            </li>
+            <li class="process-step">
+              <label class="process-choice">
+                <input type="radio" name="process-stage" aria-labelledby="stage-title-2"
+                  aria-describedby="stage-desc-2">
+                <span class="process-marker" aria-hidden="true">02</span>
+                <span class="process-copy">
+                  <span class="process-title" id="stage-title-2">Estrategia</span>
+                  <span class="process-desc" id="stage-desc-2">Definimos el enfoque creativo y visual.</span>
+                </span>
+              </label>
+            </li>
+            <li class="process-step">
+              <label class="process-choice">
+                <input type="radio" name="process-stage" aria-labelledby="stage-title-3"
+                  aria-describedby="stage-desc-3">
+                <span class="process-marker" aria-hidden="true">03</span>
+                <span class="process-copy">
+                  <span class="process-title" id="stage-title-3">Diseño</span>
+                  <span class="process-desc" id="stage-desc-3">Desarrollamos la propuesta visual de tu proyecto.</span>
+                </span>
+              </label>
+            </li>
+            <li class="process-step">
+              <label class="process-choice">
+                <input type="radio" name="process-stage" aria-labelledby="stage-title-4"
+                  aria-describedby="stage-desc-4">
+                <span class="process-marker" aria-hidden="true">04</span>
+                <span class="process-copy">
+                  <span class="process-title" id="stage-title-4">Revisión</span>
+                  <span class="process-desc" id="stage-desc-4">Ajustamos y perfeccionamos los detalles.</span>
+                </span>
+              </label>
+            </li>
+            <li class="process-step">
+              <label class="process-choice">
+                <input type="radio" name="process-stage" aria-labelledby="stage-title-5"
+                  aria-describedby="stage-desc-5">
+                <span class="process-marker" aria-hidden="true">05</span>
+                <span class="process-copy">
+                  <span class="process-title" id="stage-title-5">Entrega</span>
+                  <span class="process-desc" id="stage-desc-5">Recibes todos los archivos finales, listos para
+                    usar.</span>
+                </span>
+              </label>
+            </li>
+          </ol>
+          <span class="process-cursor" aria-hidden="true">
+            <svg viewBox="250 180 300 240" focusable="false">
+              <use href="#nord-isotipo" />
+            </svg>
+          </span>
+        </fieldset>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER (Estructura shadcnblocks footer-7 adaptada a Nord Studios) -->
+  <footer class="site-footer" id="contacto">
+    <div class="wrap">
+      <div class="footer-main" data-reveal>
+        <div class="footer-brand">
+          <a class="footer-logo" href="#inicio" aria-label="Nord Studios — Volver al inicio">
+            <img src="nord-logo.png" alt="Nord Studios">
+          </a>
+          <p class="footer-desc">
+            Estudio creativo enfocado en branding, identidad visual y contenido digital para marcas que buscan destacar.
+          </p>
+          <ul class="footer-socials" aria-label="Redes sociales">
+            <li>
+              <a href="#contacto" aria-label="Instagram">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                  stroke-linejoin="round" aria-hidden="true">
+                  <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                  <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
+                </svg>
+              </a>
+            </li>
+            <li>
+              <a href="#contacto" aria-label="LinkedIn">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                  stroke-linejoin="round" aria-hidden="true">
+                  <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+                  <rect width="4" height="12" x="2" y="9" />
+                  <circle cx="4" cy="4" r="2" />
+                </svg>
+              </a>
+            </li>
+            <li>
+              <a href="#contacto" aria-label="Behance / Portafolio">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                  stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="12" cy="12" r="10" />
+                  <path
+                    d="M8.56 2.75c4.37 6.03 6.02 9.42 8.03 17.72m2.54-15.38c-3.72 4.35-8.94 5.66-16.88 5.85m19.5 1.9c-3.5-.93-6.63-.82-8.94 0-2.58.92-5.01 2.86-7.44 6.32" />
+                </svg>
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="footer-columns">
+          <div class="footer-col">
+            <h3>Estudio</h3>
+            <ul>
+              <li><a href="#inicio">Inicio</a></li>
+              <li><a href="#presentacion">Presentación</a></li>
+              <li><a href="#proceso">Proceso creativo</a></li>
+              <li><a href="#marcas">Marcas</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h3>Servicios</h3>
+            <ul>
+              <li><a href="#presentacion">Identidad visual</a></li>
+              <li><a href="#presentacion">Branding estratégico</a></li>
+              <li><a href="#presentacion">Social media</a></li>
+              <li><a href="#proceso">Dirección creativa</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h3>Contacto</h3>
+            <ul>
+              <li><a href="mailto:hola@nordstudios.example">hola@nordstudios.example</a></li>
+              <li><a href="#inicio">Agendar llamada</a></li>
+              <li><span>Creative Agency</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 Nord Studios. Todos los derechos reservados.</p>
+        <ul class="footer-legal">
+          <li><a href="#inicio">Términos y condiciones</a></li>
+          <li><a href="#inicio">Política de privacidad</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+</body>
+
+</html>
